@@ -1,0 +1,7 @@
+{
+  "name": "Tindeq Dual Asymmetry",
+  "description": "A web application to connect to two Tindeq Progressor devices via Bluetooth Low Energy (BLE), display real-time force curves for each arm, and calculate asymmetry (AI%) using robust statistical estimators.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
